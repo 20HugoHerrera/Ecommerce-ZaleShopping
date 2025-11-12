@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "925231235792",
+    "project_id": "foodmarket-1281b",
+    "storage_bucket": "foodmarket-1281b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925231235792:android:1540aee84df1ac431c14d5",
+        "android_client_info": {
+          "package_name": "com.example.foodmarket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCy9-TmrHO9TieJRMhRUfnrsL83s0Mtp_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
